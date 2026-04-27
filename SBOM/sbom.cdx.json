@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyyaml.org/wiki/LibYAML"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libyaml",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libyaml"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "20808dc08fd0dbb7b8444ecf6e46c352bc48679acb76b26e33fe54b89f8cc511"
+        }
+      ],
+      "purl": "pkg:rpm/libyaml@0.2.5-1",
+      "type": "library",
+      "version": "0.2.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c642ae9b75fee120b2d96c712538bd2cf283228d2337df2cf2988e3c02678ef4"
+        }
+      ],
+      "name": "yaml-0.2.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "yaml-0.2.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyyaml.org/wiki/LibYAML"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libyaml",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libyaml"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "20808dc08fd0dbb7b8444ecf6e46c352bc48679acb76b26e33fe54b89f8cc511"
+        }
+      ],
+      "purl": "pkg:rpm/libyaml@0.2.5-1",
+      "type": "library",
+      "version": "0.2.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libyaml",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.2.5-1",
+        "old": "0.2.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libyaml",
+        "old": "libyaml"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.2.5",
+        "old": "0.2.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "yaml-0.2.5.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66",
+      "exists_in_core": true,
+      "new_sha256": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66",
+      "old_lock_sha256": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66"
+    },
+    "spec_file": "libyaml.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libyaml",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:yaml:libyaml:*:*:*:*:*:*:*:*",
+      "reason": "github yaml/libyaml"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libyaml:libyaml:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "libyaml = 0.2.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libyaml@0.2.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "20808dc08fd0dbb7b8444ecf6e46c352bc48679acb76b26e33fe54b89f8cc511",
+  "metadata_format": 2,
+  "package_dir": "libyaml",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libyaml.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "yaml-0.2.5.tar.gz",
+        "gost12": "552e28f15a387eb7119b97f79500ce6050e9663b888b9dc83a04a97f7ff11400",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "yaml-0.2.5.tar.gz",
+        "remote_url": "https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz",
+        "sha256": "c642ae9b75fee120b2d96c712538bd2cf283228d2337df2cf2988e3c02678ef4",
+        "size": 609454,
+        "token": "https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz",
+        "wanted": "yaml-0.2.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.2.5-1",
+    "gost12": "ded5cfaae9c228e7b417b6aae05bf91f73545a0782ad9ff00892422c1f182d9f",
+    "license": "MIT",
+    "name_tag": "libyaml",
+    "preprocessed_sha256": "6a9aa670409dc21d343bcc546f5731222e7a8e61daf68f66540403ec910cd112",
+    "release": "1",
+    "sha256": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66",
+    "summary": "Library for parsing YAML",
+    "url": "https://pyyaml.org/wiki/LibYAML",
+    "version": "0.2.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "yaml/libyaml"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "pyyaml.org"
+    ]
+  }
+}

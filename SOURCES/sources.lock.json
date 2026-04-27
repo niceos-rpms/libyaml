@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "yaml-0.2.5.tar.gz",
+      "gost12": "552e28f15a387eb7119b97f79500ce6050e9663b888b9dc83a04a97f7ff11400",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "yaml-0.2.5.tar.gz",
+      "remote_url": "https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz",
+      "sha256": "c642ae9b75fee120b2d96c712538bd2cf283228d2337df2cf2988e3c02678ef4",
+      "size": 609454,
+      "token": "https://github.com/yaml/libyaml/releases/download/0.2.5/yaml-0.2.5.tar.gz",
+      "wanted": "yaml-0.2.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libyaml",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.2.5-1",
+    "name": "libyaml",
+    "release": "1",
+    "version": "0.2.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libyaml.spec",
+    "gost12": "ded5cfaae9c228e7b417b6aae05bf91f73545a0782ad9ff00892422c1f182d9f",
+    "preprocessed_sha256": "6a9aa670409dc21d343bcc546f5731222e7a8e61daf68f66540403ec910cd112",
+    "sha256": "c651bd70e5e751431abe285116e17aded9eae6e9caa55b9128cb6511477adb66"
+  }
+}
